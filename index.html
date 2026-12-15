@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLASSROOM 67</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#08090e;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px 7%;display:flex;
+ justify-content:space-between;align-items:center;
+ border-bottom:1px solid #20212d;
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:#8875ff}
+nav a{color:#aaa;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{
+ padding:75px 7% 65px;
+ background:radial-gradient(ellipse at 75% 20%,#292052 0%,#11101e 35%,#08090e 75%);
+}
+.tag{color:#9b8aff;font-size:12px;letter-spacing:3px}
+h1{font-size:clamp(40px,8vw,75px);margin:18px 0}
+h1 span{color:#9180ff}
+.hero p{color:#aaa;line-height:1.7}
+.search{
+ margin-top:30px;width:min(100%,520px);
+ padding:16px;border:1px solid #343348;
+ background:#171722;color:white;border-radius:12px;
+ font-size:16px;outline:none;
+}
+main{padding:35px 7%}
+.section-title{font-size:24px;margin-bottom:20px}
+.categories{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.cat{
+ background:#171722;border:1px solid #303044;
+ color:#ddd;padding:12px 20px;border-radius:30px;
+ cursor:pointer;
+}
+.cat.active,.cat:hover{background:#7561e8;color:white}
+.games{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:20px;
+}
+.game{
+ background:#14151f;border:1px solid #282938;
+ border-radius:17px;overflow:hidden;
+ transition:.2s;
+}
+.game:hover{transform:translateY(-5px);border-color:#8270ff}
+.art{
+ height:145px;display:grid;place-items:center;
+ font-size:65px;
+ background:linear-gradient(135deg,#242044,#171c30);
+}
+.game-info{padding:17px}
+.game-info h3{margin:0 0 8px}
+.game-info p{color:#999;font-size:13px}
+.game-info a{
+ display:block;text-align:center;
+ background:#7160df;color:white;
+ text-decoration:none;padding:11px;border-radius:9px;
+ margin-top:15px;
+}
+.social{
+ margin:50px 7%;padding:30px;
+ background:#14151f;border:1px solid #292938;
+ border-radius:18px;text-align:center;
+}
+.social a{color:#a99bff;text-decoration:none;margin:12px}
+footer{text-align:center;color:#777;padding:30px;border-top:1px solid #222}
+[hidden]{display:none!important}
+@media(max-width:600px){
+ header{padding:20px 5%}
+ nav a{margin-left:9px;font-size:12px}
+ main{padding:25px 5%}
+ .hero{padding:60px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">CLASSROOM <span>67</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#games">Games</a>
+  <a href="#social">Social</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div class="tag">YOUR GAMING DESTINATION</div>
+ <h1>PLAY MORE.<br><span>HAVE FUN.</span></h1>
+ <p>Discover games, explore new worlds and enjoy<br>
+ your favorite games in one place.</p>
+ <input class="search" id="search"
+ placeholder="🔍 Search games..." aria-label="Search games">
+</section>
+
+<main id="games">
+ <h2 class="section-title">Explore Games</h2>
+ <div class="categories">
+  <button class="cat active" data-category="All">All Games</button>
+  <button class="cat" data-category="Racing">🏎 Racing</button>
+  <button class="cat" data-category="Action">⚔ Action</button>
+  <button class="cat" data-category="Puzzle">🧩 Puzzle</button>
+  <button class="cat" data-category="Sports">⚽ Sports</button>
+ </div>
+
+ <div class="games" id="gameList">
+  <article class="game" data-category="Racing">
+   <div class="art">🏎️</div>
+   <div class="game-info">
+    <h3>Racing Zone</h3>
+    <p>Racing • Driving</p>
+    <a href="https://www.crazygames.com/t/racing" target="_blank">Explore Games ↗</a>
+   </div>
+  </article>
+
+  <article class="game" data-category="Action">
+   <div class="art">⚔️</div>
+   <div class="game-info">
+    <h3>Action World</h3>
+    <p>Action • Adventure</p>
+    <a href="https://www.crazygames.com/t/action" target="_blank">Explore Games ↗</a>
+   </div>
+  </article>
+
+  <article class="game" data-category="Puzzle">
+   <div class="art">🧩</div>
+   <div class="game-info">
+    <h3>Puzzle Master</h3>
+    <p>Puzzle • Brain Games</p>
+    <a href="https://www.crazygames.com/t/puzzle" target="_blank">Explore Games ↗</a>
+   </div>
+  </article>
+
+  <article class="game" data-category="Sports">
+   <div class="art">⚽</div>
+   <div class="game-info">
+    <h3>Sports Arena</h3>
+    <p>Sports • Competition</p>
+    <a href="https://www.crazygames.com/t/sports" target="_blank">Explore Games ↗</a>
+   </div>
+  </article>
+ </div>
+ <p id="empty" hidden>No games found.</p>
+</main>
+
+<section class="social" id="social">
+ <h2>Join Our Community</h2>
+ <p>Follow CLASSROOM 67</p>
+ <a href="https://discord.com/" target="_blank">Discord</a>
+ <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+ <a href="https://www.snapchat.com/" target="_blank">Snapchat</a>
+ <a href="https://www.roblox.com/" target="_blank">Roblox</a>
+</section>
+
+<footer>
+ CLASSROOM 67 © 2026 — All Rights Reserved
+</footer>
+
+<script>
+const search=document.getElementById('search');
+const cards=[...document.querySelectorAll('.game')];
+const buttons=[...document.querySelectorAll('.cat')];
+let category='All';
+
+function update(){
+ let count=0;
+ cards.forEach(card=>{
+  const matchesCategory=category==='All'||card.dataset.category===category;
+  const matchesSearch=card.innerText.toLowerCase().includes(search.value.toLowerCase());
+  card.hidden=!(matchesCategory&&matchesSearch);
+  if(!card.hidden)count++;
+ });
+ document.getElementById('empty').hidden=count!==0;
+}
+buttons.forEach(button=>{
+ button.addEventListener('click',()=>{
+  category=button.dataset.category;
+  buttons.forEach(b=>b.classList.toggle('active',b===button));
+  update();
+ });
+});
+search.addEventListener('input',update);
+</script>
+</body>
+</html>
